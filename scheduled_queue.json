@@ -3422,5 +3422,136 @@
     "video_path": null,
     "published": false,
     "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-12-14",
+    "topic": "[NEWS] What does Eisenkot taking over Gaza strikes mean for the entire Middle East?",
+    "title": "غزة 2024: أيزنكوت يعلن السيطرة العسكرية الكاملة",
+    "script_path": "batch_output/2026-12-14/script.json",
+    "video_path": "batch_output/2026-12-14/short.mp4",
+    "audio_path": "batch_output/2026-12-14/narration.mp3",
+    "thumbnail_path": "batch_output/2026-12-14/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🎯 Prediction challenge: Only 5% get this right!\n\nWhat's the REAL endgame here? Comment your theory 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on غزة 2024: أيزنكوت يعلن السيطرة العسكرية ... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "This feels like a win for Israel, but what about the long-term stability of the region? 🤔",
+      "prediction_game": "🎯 PREDICTION GAME: What happens by end of 2026?\n\nDrop your prediction — I'll pin the best one! 📌\n\nMost creative prediction wins a shoutout! 🏆"
+    },
+    "score": 33
+  },
+  {
+    "scheduled_date": "2026-12-15",
+    "topic": "[NEWS] Iran war updates: Here's What It Means for the World",
+    "title": "صادم: إيران تملك أسلحة نووية؟ حقيقة يخفيها الغرب!",
+    "script_path": "batch_output/2026-12-15/script.json",
+    "video_path": "batch_output/2026-12-15/short.mp4",
+    "audio_path": "batch_output/2026-12-15/narration.mp3",
+    "thumbnail_path": "batch_output/2026-12-15/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🔥 Bold prediction time: How does this end?\n\nA) Escalation 💥\nB) Diplomacy 🤝\nC) Surprise twist 🔄\n\nDrop your answer! 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on صادم: إيران تملك أسلحة نووية؟ حقيقة يخفي... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🧠 INTEL TEST: Based on this briefing...\n\nWhat would YOU do as commander-in-chief?\nMost strategic answer wins! 🎖️👇"
+    },
+    "score": 36
+  },
+  {
+    "scheduled_date": "2026-12-16",
+    "topic": "[NEWS] Iran just made a historic move in Africa: Here's why it changes everything",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-12-17",
+    "topic": "Israel's Trophy System: Why Tanks Are Almost Impossible to Destroy",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-12-18",
+    "topic": "Iran's Proxy Network: The Most Powerful Non-State Military in the World",
+    "title": "خطير: شبكة إيران.. أقوى جيش غير دولي!",
+    "script_path": "batch_output/2026-12-18/script.json",
+    "video_path": "batch_output/2026-12-18/short.mp4",
+    "audio_path": "batch_output/2026-12-18/narration.mp3",
+    "thumbnail_path": "batch_output/2026-12-18/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "⚡ Hot take: What happens next?\n\n🔴 Full-scale war\n🟡 Cold war standoff\n🟢 Peace deal\n\nVote below! Most get this WRONG 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on خطير: شبكة إيران.. أقوى جيش غير دولي!... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🧠 INTEL TEST: Based on this briefing...\n\nWhat would YOU do as commander-in-chief?\nMost strategic answer wins! 🎖️👇"
+    },
+    "score": 33
+  },
+  {
+    "scheduled_date": "2026-12-19",
+    "topic": "[NEWS] Why Gadi Eisenkot's refusal to review the Iran strike plan terrifies military analysts",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-12-20",
+    "topic": "What if Iran Closes the Strait of Hormuz Tomorrow?",
+    "title": "مرعب: إيران تغلق مضيق هرمز غداً؟",
+    "script_path": "batch_output/2026-12-20/script.json",
+    "video_path": "batch_output/2026-12-20/short.mp4",
+    "audio_path": "batch_output/2026-12-20/narration.mp3",
+    "thumbnail_path": "batch_output/2026-12-20/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "⚡ Hot take: What happens next?\n\n🔴 Full-scale war\n🟡 Cold war standoff\n🟢 Peace deal\n\nVote below! Most get this WRONG 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on مرعب: إيران تغلق مضيق هرمز غداً؟... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "⚡ 30-SECOND CHALLENGE: After watching this video...\n\nWhat's the ONE thing that could change everything?\nBest answer gets pinned! 📌👇"
+    },
+    "score": 34
   }
 ]
